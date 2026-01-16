@@ -1,0 +1,140 @@
+.catalog {
+  padding: 60px 0;
+}
+
+.catalog-inner {
+	padding: 0 20px;
+}
+
+.catalog-label {
+  display: block;
+  font-size: 14px;
+  color: #9aa4b2;
+  margin-bottom: 8px;
+}
+
+.catalog-title {
+	font-weight: 500;;
+  margin-bottom: 40px;
+	font-size: 40px
+}
+
+.catalog-grid {
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));  
+  gap: 30px;
+	row-gap: 40px;
+}
+
+.catalog-card {
+  background: linear-gradient(180deg, rgba(223, 234, 248, 0.5) 0%, rgba(93, 121, 187, 0.7) 100%);
+  padding: 32px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+	justify-content: space-between;
+	gap: 30px;
+  height: 320px;
+  border-radius: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+	position: relative;
+}
+
+.catalog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.catalog-card-image,
+.catalog-card-image-mindray,
+.catalog-card-image-bmt,
+.catalog-card-image-master,
+.catalog-card-image-scalpel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+	height: 400px;
+}
+
+.catalog-card-brand,
+.catalog-card-icon {
+  font-size: 32px;
+  font-weight: 700;
+  color: #223B87;
+}
+
+.catalog-card-footer {
+	width: calc(100% - 64px);
+	position: absolute;
+	bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.catalog-card-footer-title {
+	font-size: 18px;
+	font-weight: 500;
+	color: white;
+}
+
+.catalog-card-arrow {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@media (max-width: 576px) {
+  .catalog-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.catalog-card {
+		padding: 10px;
+		height: 200px;
+		gap: 5px
+	}
+
+	.catalog-card-footer {
+		width: calc(100% - 20px);
+		bottom: 10px;
+	}
+
+	.catalog-title {
+		font-size: 25px;
+	}
+	.catalog-label {
+		font-size: 14px;
+		max-width: 80%;
+	}
+	.catalog-card-footer-title {
+		font-size: 16px;
+		width: 80%;
+	}
+	.catalog-grid {
+		gap: 20px
+	}
+
+	.catalog-card-image-mindray img{
+		width: 196px;
+		height: 46px;
+	}
+
+	.catalog-card-image img{
+		width: 140px;
+		height: auto;
+	}
+
+	.catalog-card-image-bmt img{
+		width: 110px;
+		height: 110px;
+	}
+	.catalog-card-image-master img{
+		width: 200px;
+		height: auto;
+	}
+	.catalog-card-image-scalpel img {
+		width: 80px;
+		height: auto;
+	}
+}

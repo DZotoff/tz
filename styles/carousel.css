@@ -1,0 +1,152 @@
+.carousel {
+    position: relative;
+    height: 908px;
+    overflow: hidden;
+}
+
+.carousel-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+}
+
+.carousel-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 60, 120, 0.55);
+}
+
+.carousel-content {
+    position: relative;
+    z-index: 2;
+    transform: translateY(-50%);
+    color: #fff;
+    max-width: 600px;
+    transition: opacity 0.8s ease;
+    max-width: 532px
+}
+
+.carousel-content-container {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.carousel-content.active {
+		position: absolute;
+    opacity: 1;
+    top: 50%;
+    left: 225px;
+}
+
+.carousel-content:not(.active) {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.carousel h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease 0.2s, transform 0.8s ease 0.2s;
+}
+
+.carousel-content.active h1 {
+    opacity: 1;
+    transform: translateY(0);
+    font-size: 80px;
+    font-weight: 500;
+}
+
+.carousel p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease 0.4s, transform 0.8s ease 0.4s;
+}
+
+.carousel-content.active p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.carousel-content.active .btn-primary {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.carousel-indicators {
+    position: absolute;
+    top: 90%;
+    right: 20px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+		justify-content: space-between;
+    gap: 16px;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+}
+
+.indicator.active {
+    background: #223B87;
+}
+
+.control-buttons {
+	display: flex;
+	gap: 5px;
+}
+
+.carousel-indicators button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+		border-radius: 5px;
+		border: 0;
+}
+
+@media (max-width: 576px) {
+	.carousel {
+		height: 650px;
+	}
+	.carousel-slide {
+		background-position: 73% center;
+	}
+	.carousel-content.active {
+		left: 20px;
+		right: 20px;
+		top: 70%;
+		line-height: 1;
+	}
+	.carousel-content.active h1 {
+		font-size: 32px;
+		font-weight: 500;
+		width: 75%;
+	}
+	.carousel-content.active p {
+		font-size: 14px;
+		font-weight: 400;
+		width: 85%;
+	}
+	.carousel-indicators {
+		left: 20px;
+		right: auto;
+	}
+}

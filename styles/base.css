@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'ST Sans Trial regular';
+}
+
+@font-face {
+  font-family: 'ST Sans Trial regular';
+  src: url('../fonts/STSansTrial-Regular.otf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ST Sans Trial medium';
+  src: url('../fonts/STSansTrial-Medium.otf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  color: #1a1a1a;
+  background: #fff;
+}
+
+.container {
+  max-width: 1440px;
+	margin-inline: auto;
+	padding: 20px;
+}
+
+.main-title {
+  font-size: 36px;
+  font-weight: 500;
+  font-family: 'ST Sans Trial medium';
+}
